@@ -1,0 +1,27 @@
+{
+  "name": "bela-shoes-pos",
+  "version": "1.0.0",
+  "description": "Bela Shoes - billing, stock, UPI and customer display (Laptop + Android APK)",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win portable",
+    "cap:sync": "mkdir -p www && cp index.html display.html www/ && cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/cli": "^6.0.0",
+    "@capacitor/core": "^6.0.0"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0"
+  },
+  "build": {
+    "appId": "com.belashoes.pos",
+    "productName": "Bela Shoes POS",
+    "files": ["main.js", "index.html", "display.html", "package.json"],
+    "win": { "target": ["portable"] }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "appId": "com.belashoes.pos",
+  "appName": "Bela Shoes",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}
